@@ -1,5 +1,5 @@
 # MyAIAgent
-
+!this was made only for learning purposes - this is just a project and a toy-agent!
 A command-line AI coding agent built with Python and the Google Gemini API. Given a prompt describing a bug, the agent autonomously explores the codebase, reads and modifies files, runs tests, and verifies fixes — without any further input from the user.
 
 Built as part of the [boot.dev](https://www.boot.dev) AI Agents course.
